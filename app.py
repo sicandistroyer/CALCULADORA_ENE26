@@ -24,9 +24,9 @@ if __name__ == "__main__":
     while True:
         op = menu()
 
-        if op in ['1','2','3','4']:
+        if op in ['1','2','3','4','5']:
 
-            if op == '4':
+            if op == '5':
                 print("*** B Y E *** ")
                 break
 
@@ -41,6 +41,9 @@ if __name__ == "__main__":
             
             if op == '3':
                 print(f"La division de {a} / {b} = {division(a,b)}")
+            
+            if op == '4':
+                print(f"La multiplicacion de {a} * {b} = {multiplicacion(a,b)}")
                 
         else:
             print("*** Opción incorrecta, intentalo de nuevo ***")
