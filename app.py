@@ -14,7 +14,12 @@ def resta(a,b):
     return a - b
 
 def division(a,b):
-    return a / b
+    try:
+        resul = a / b
+    except ZeroDivisionError:
+        return "Error al dividir entre cero"
+    
+    return resul
 
 if __name__ == "__main__":
     while True:
