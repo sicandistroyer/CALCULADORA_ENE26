@@ -3,7 +3,8 @@ def menu ():
     print("1. Suma")
     print("2. Resta")
     print("3. Division")
-    print("4. Salir")
+    print("4. Multiplicacion")
+    print("5. Salir")
     op = input("Selecciona una opción -> ")
     return op
 
@@ -15,6 +16,9 @@ def resta(a,b):
 
 def division(a,b):
     return a / b
+
+def multiplicacion(a,b):
+    return a * b
 
 if __name__ == "__main__":
     while True:
